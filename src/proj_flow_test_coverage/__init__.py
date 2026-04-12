@@ -6,4 +6,4 @@ The **proj_flow_test_coverage** contains only ``__version__`` to be updated, not
 This is in an attempt to make this module easy to load initially.
 """
 
-__version__ = "0.1.0"
+__version__ = "0.1.1"
