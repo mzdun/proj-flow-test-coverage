@@ -4,6 +4,14 @@ Changelog
 
 All notable changes to this project will be documented in this file.
 
+`0.1.2 <https://github.com/mzdun/proj-flow-test-coverage/compare/v0.1.1...v0.1.2>`_ (2026-12-25)
+================================================================================================
+
+Documentation
+-------------
+
+- update code of conduct contact email (`098d9ee <https://github.com/mzdun/proj-flow-test-coverage/commit/098d9ee9be0db9b58ca0c02a9366a640859780c9>`_)
+
 `0.1.1 <https://github.com/mzdun/proj-flow-test-coverage/compare/v0.1.0...v0.1.1>`_ (2026-04-12)
 ================================================================================================
 
